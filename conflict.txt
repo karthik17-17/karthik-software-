@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Line from module1
+=======
+Line from module2
+>>>>>>> module2
